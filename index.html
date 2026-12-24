@@ -118,12 +118,12 @@
     <h3>What Data Is Deleted</h3>
     <ul>
         <li>Your <strong>Firebase Authentication</strong> account (Anonymous, Google, or Google Play Games link).</li>
-        <li>Your <strong>Cloud Firestore</strong> user profile (display name, email address, and last login timestamp), cloud game progress (level, coins, lives, and nickname), and all registered push notification tokens (<code>fcmTokens</code>).</li>
+        <li>Your <strong>Cloud Firestore</strong> user profile (display name, email address, and last login timestamp), cloud game progress (level, coins, lives, nickname, and Premium status), and all registered push notification tokens (<code>fcmTokens</code>).</li>
         <li>When deleted in-app, your <strong>local game progress</strong> on the device is also reset and automatic sign-in is turned off until you explicitly choose to sign in again.</li>
     </ul>
     <h3>What Data Is Retained or Managed Separately</h3>
     <ul>
-        <li><strong>Google Play Purchases (Premium):</strong> In-app purchase records are processed and retained by Google Play (not stored on our servers). If you purchased Premium, Google Play Billing can automatically restore your Premium unlock on the same Google Play account.</li>
+        <li><strong>Google Play Purchases (Premium):</strong> Your purchase and payment records are processed and retained by Google Play. The Premium status we keep with your game progress in Firebase is deleted with your account. If you purchased Premium, Google Play Billing can restore it on the same Google Play account.</li>
         <li><strong>Diagnostics &amp; Aggregated Analytics:</strong> De-identified crash logs and aggregated analytics collected by Firebase Crashlytics and Firebase Analytics cannot be tied back to your deleted account and follow Google's standard retention windows.</li>
     </ul>
 
