@@ -1,6 +1,6 @@
-# Chroma Sort Color Ball Puzzle - Privacy Policy
+# Chroma Sort: Drop Puzzle - Privacy Policy
 
-This repository hosts the official Privacy Policy for the **Chroma Sort Color Ball Puzzle** mobile game, published on the Google Play Store.
+This repository hosts the official Privacy Policy for the **Chroma Sort: Drop Puzzle** (also known as Chroma Sort Color Ball Puzzle) mobile game, published on the Google Play Store by Droid Craft Works.
 
 You can view the live Privacy Policy page here:
 👉 **[Chroma Sort Privacy Policy](https://rmeneghelo.github.io/chroma-sort-privacy/)**
